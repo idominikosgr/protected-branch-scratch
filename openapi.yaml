@@ -1,0 +1,17 @@
+openapi: 3.1.0
+info: { title: Pet API, version: "1.0", description: Everything about pets. }
+paths:
+  /pets/{petId}:
+    get:
+      operationId: getPetById
+      tags: [Pets]
+      summary: Find a pet
+      description: Returns one pet, or 404 for an unknown petId.
+      parameters:
+        - { name: petId, in: path, required: true, schema: { type: string }, description: The tag number engraved on the collar. }
+      responses: { "200": { description: A pet } }
+  /pets:
+    post:
+      operationId: createPet
+      tags: [Pets]
+      responses: { "201": { description: Created } }
