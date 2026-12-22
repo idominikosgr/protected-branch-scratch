@@ -7,3 +7,5 @@ title: Stamped
 # Stamped
 
 First line.
+
+More.
