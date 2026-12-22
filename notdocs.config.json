@@ -1,0 +1,1 @@
+{ "docsRoot": "docs", "openapi": [{ "spec": "openapi.yaml", "path": "reference/api", "visibility": "public" }] }
