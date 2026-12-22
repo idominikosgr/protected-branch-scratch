@@ -6,4 +6,4 @@ title: Stamped
 
 # Stamped
 
-First line.
+First line. Revert check.
